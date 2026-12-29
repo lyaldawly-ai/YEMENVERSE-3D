@@ -206,7 +206,7 @@ export const LandmarkDetailPage: React.FC = () => {
 
           <div>
             <img
-              src={landmark.coverImageUrl || 'https://commons.wikimedia.org/wiki/Special:FilePath/Bab_al_Yemen.jpg?width=1200'}
+              src={landmark.coverImageUrl || '/images/bab-al-yaman.png'}
               alt={landmark.nameAr}
               style={{ width: '100%', height: 280, objectFit: 'cover', borderRadius: 12, border: '1px solid var(--border-subtle)' }}
             />

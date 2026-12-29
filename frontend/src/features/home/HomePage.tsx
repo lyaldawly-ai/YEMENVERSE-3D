@@ -99,7 +99,7 @@ export const HomePage: React.FC = () => {
                   style={{ padding: 14 }}
                 >
                   <img
-                    src={gov.imageUrl || 'https://commons.wikimedia.org/wiki/Special:FilePath/Bab_al_Yemen.jpg?width=1200'}
+                    src={gov.imageUrl || '/images/bab-al-yaman.png'}
                     alt={gov.nameAr}
                     className="media-cover"
                     style={{ height: 135 }}

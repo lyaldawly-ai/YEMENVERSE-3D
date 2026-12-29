@@ -12,7 +12,7 @@ export const LandmarkCard: React.FC<{ landmark: Landmark }> = ({ landmark }) => 
         <img
           src={
             landmark.coverImageUrl ||
-            'https://commons.wikimedia.org/wiki/Special:FilePath/Bab_al_Yemen.jpg?width=1200'
+            '/images/bab-al-yaman.png'
           }
           alt={landmark.nameAr}
           className="media-cover"

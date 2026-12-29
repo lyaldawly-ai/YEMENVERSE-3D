@@ -65,7 +65,7 @@ async function main() {
       nameEn: "Sana'a",
       description:
         'تضم مدينة صنعاء القديمة المدرجة على قائمة التراث العالمي لليونسكو منذ عام 1986، وتشتهر بمنازلها البرجية المزخرفة بالقمريات والجص الأبيض وبوابتها التاريخية باب اليمن.',
-      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bab_al_Yemen.jpg?width=1200',
+      imageUrl: '/images/bab-al-yaman.png',
     },
   });
 
@@ -78,7 +78,7 @@ async function main() {
       nameEn: 'Al-Mahwit',
       description:
         'محافظة جبلية خضراء غرب صنعاء تتميز بمدرجاتها الزراعية وبلداتها التاريخية المعلقة على قمم الجبال مثل شبام كوكبان والطويلة.',
-      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Mahweet,_Yemen_(14616572461).jpg?width=1200',
+      imageUrl: '/images/al-mahwit.png',
     },
   });
 
@@ -91,7 +91,7 @@ async function main() {
       nameEn: 'Raymah',
       description:
         'تشتهر بطبيعتها الجبلية الساحرة وقلاعها التاريخية وأسواقها التقليدية في مرتفعات الجبين وكسمة.',
-      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Village_in_Raymah_governorate.jpg?width=1200',
+      imageUrl: '/images/raymah.png',
     },
   });
 
@@ -104,7 +104,7 @@ async function main() {
       nameEn: 'Amran',
       description:
         'تضم مدناً تاريخية محصنة بأسوار طينية وحجرية عريقة، أبرزها عمران القديمة وحبابة وذيبين وشهارة.',
-      imageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Shaharah_Bridge.jpg?width=1200',
+      imageUrl: '/images/shaharah-bridge.png',
     },
   });
 
@@ -129,7 +129,7 @@ async function main() {
       historicalPeriod: 'العصر الإسلامي / العثماني المتأخر',
       constructionYear: 'القرن السابع عشر الميلادي (أُعيد بناؤه بالشكل الحالي نحو 1875م)',
       isDateVerified: true,
-      coverImageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Bab_al_Yemen.jpg?width=1200',
+      coverImageUrl: '/images/bab-al-yaman.png',
       recognitionKeywords: ['باب اليمن', 'bab al-yaman', 'صنعاء القديمة', 'gate', 'بوابة', 'sanaa'],
       isRecognitionReady: true,
       hasIndoorTour: false,
@@ -160,7 +160,7 @@ async function main() {
       historicalPeriod: 'العمارة الصنعانية التقليدية',
       constructionYear: null,
       isDateVerified: false,
-      coverImageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Tower_House_in_the_Old_City_of_Sana%27a_(2286819294).jpg?width=1200',
+      coverImageUrl: '/images/sanaa-tower-house.png',
       recognitionKeywords: ['بيت تراثي', 'قمرية', 'tower house', 'مفرج', 'صنعاء'],
       isRecognitionReady: true,
       hasIndoorTour: true,
@@ -191,7 +191,7 @@ async function main() {
       historicalPeriod: 'ما قبل الإسلام والعصور الإسلامية المتعاقبة',
       constructionYear: null,
       isDateVerified: false,
-      coverImageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Kawkaban.jpg?width=1200',
+      coverImageUrl: '/images/kawkaban.png',
       recognitionKeywords: ['كوكبان', 'شبام', 'kawkaban', 'المحويت', 'حصن'],
       isRecognitionReady: false,
       hasIndoorTour: false,
@@ -222,7 +222,7 @@ async function main() {
       historicalPeriod: 'العمارة الجبلية التقليدية في ريمة',
       constructionYear: null,
       isDateVerified: false,
-      coverImageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Village_in_Raymah_governorate.jpg?width=1200',
+      coverImageUrl: '/images/raymah.png',
       recognitionKeywords: ['الجبين', 'ريمة', 'raymah', 'جبل'],
       isRecognitionReady: false,
       hasIndoorTour: false,
@@ -253,7 +253,7 @@ async function main() {
       historicalPeriod: 'القرن السابع عشر الميلادي',
       constructionYear: 'نحو 1605م (عهد الإمام القاسم بن محمد / يُراجع اختلاف المصادر)',
       isDateVerified: true,
-      coverImageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Shaharah_Bridge.jpg?width=1200',
+      coverImageUrl: '/images/shaharah-bridge.png',
       recognitionKeywords: ['شهارة', 'جسر شهارة', 'shaharah', 'bridge', 'عمران'],
       isRecognitionReady: true,
       hasIndoorTour: false,
@@ -280,7 +280,7 @@ async function main() {
       latitude: 15.568,
       longitude: 43.91,
       isDateVerified: false,
-      coverImageUrl: 'https://commons.wikimedia.org/wiki/Special:FilePath/Hababa_flickr01.jpg?width=1200',
+      coverImageUrl: '/images/hababah.png',
       status: PublicationStatus.PENDING_REVIEW,
       createdById: editor.id,
     },
